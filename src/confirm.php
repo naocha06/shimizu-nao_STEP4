@@ -21,7 +21,7 @@
       //バリデーション
       if (!preg_match("/^[ぁ-んァ-ヶ一-龠a-zA-Z\s]+$/u", $name)) {
         echo "<p>名前はひらがな、カタカナ、漢字、英字のみ使用できます。 </p>";
-      }elseif (!is_numeric($age)||$age<0|| $age>150) {
+      }elseif (!is_numeric($age)||$age<0||$age>150) {
         echo "<p>年齢は0から150の間で入力してください。 </p>";
       }elseif (!preg_match("/^[0-9-]+$/", $tel)) {
         echo "<p>電話番号は半角数字とハイフンのみ使用できます。 </p>";
